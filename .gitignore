@@ -1,0 +1,4 @@
+node_modules/
+.gradle/
+local.properties
+android/.gradle/

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">BAKLAVA TOWER</string>
+    <string name="title_activity_main">BAKLAVA TOWER</string>
+    <string name="package_name">com.musto.baklavatower</string>
+    <string name="custom_url_scheme">com.musto.baklavatower</string>
+</resources>
